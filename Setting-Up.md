@@ -1,6 +1,6 @@
 # Portal Setup
 
-## Note!! When placing portals against a wall, place the panel NOT THE PORTAL against the wall!
+**Note!! When placing portals against a wall, place the panel NOT THE PORTAL against the wall!**
 
 Portals need to be in pairs in order to work, obviously! Drag 2 portals into the game world. In the details panel of each portal, select the Exit Portal as the other portal. This will automatically teleport the player to the other portal when they step into one.
 
