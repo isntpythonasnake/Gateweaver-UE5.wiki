@@ -20,3 +20,14 @@ In the details panel of said portal, you'll find the Portal Setup and the Is Por
 5. Is Portal Default Hidden: If you'd like the portals to show on level load because by default, the portals are hidden to reduce lag.
 6. Is Portal For Gun?: Set to true if you'd like to link this portal to a portal gun.
 7. BP Portal Gun: If (6) is set to true, select the portal gun to link this portal to.
+
+# Level Trigger Setup
+Level Triggers deactivate portals and/or destroys the cube if it exists in the world.
+
+In the details panel, change these values to whatever you need: <br/>
+<img width="517" height="221" alt="image" src="https://github.com/user-attachments/assets/5ac4025b-9c2b-40ca-bcfa-741164ee9e7c" />
+1. Type Of Trigger: Use Enter for level start, Exit for level end. Enter activates portals, Exit deactivates them. Simple!
+2. Just Spawn Portals?: Set to true if you'd like it to only spawn portals not deactivate other portals. Useful for when you're putting triggers inside a level without the need to deactivate any portals.
+3. Portals to Spawn: Add all the portals within the level that you'd like to activate automatically. Note: The portals have to be in the world!
+4. Has Cube Spawner?: If a cube spawner exists in the level, set to true. This destroys the spawned in cube when player walks through.
+5. BP Cube Spawner: Set this to the cube spawner in the level.
