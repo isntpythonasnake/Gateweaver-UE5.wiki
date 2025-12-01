@@ -1,6 +1,7 @@
 # Table of Contents  
 - [Portal Setup](#portal-setup)  
 - [Level Trigger Setup](#level-trigger-setup)  
+- [Portal Gun Setup](#portal-gun-setup)  
 
 # Portal Setup
 
