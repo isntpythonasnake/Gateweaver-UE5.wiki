@@ -1,8 +1,12 @@
+# Table of Contents  
+- [Portal Setup](#portal-setup)  
+- 
+
 # Portal Setup
 
 **Note!! When placing portals against a wall, place the panel NOT THE PORTAL against the wall! It's due to some Z-fighting thing I'm not exactly sure why?**
 
-Portals need to be in pairs in order to work, obviously! Drag 2 portals into the game world. In the details panel of each portal, select the Exit Portal as the other portal. This will automatically teleport the player to the other portal when they step into one.
+Portals need to be in pairs in order to work, obviously! Drag 2 portals into the game world. 
 
 New portals will look like this. Don't be too intimidated by the unassuming textures. <br/>
 <img width="535" height="726" alt="Screenshot 2025-11-23 000930" src="https://github.com/user-attachments/assets/f13a483e-8024-4b26-b302-c3a22beb73a6" /><br/>
