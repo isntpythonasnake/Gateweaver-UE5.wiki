@@ -29,11 +29,13 @@ In the details panel of said portal, you'll find the Portal Setup and the Is Por
 Level Triggers deactivate portals and/or destroys the cube if it exists in the world.
 
 In the details panel, change these values to whatever you need: <br/>
-<img width="517" height="221" alt="image" src="https://github.com/user-attachments/assets/5ac4025b-9c2b-40ca-bcfa-741164ee9e7c" />
+<img width="506" height="297" alt="image" src="https://github.com/user-attachments/assets/6f78afc7-4750-411d-8af5-0599889f9bf3" />
+
 
 **Setup**
 1. Type Of Trigger: Use Enter for level start, Exit for level end. Enter activates portals, Exit deactivates them. Simple!
-2. Just Spawn Portals?: Set to true if you'd like it to only spawn portals not deactivate other portals. Useful for when you're putting triggers inside a level without the need to deactivate any portals.<br/><br/>
+2. Just Spawn Portals?: Set to true if you'd like it to only spawn portals not deactivate other portals. Useful for when you're putting triggers inside a level without the need to deactivate any portals.
+3. Has Portal Gun?: Set to true if you'd like to detach the picked up portal gun. It'll teleport back to its original transform in the world.<br/><br/>
 
 **Just Spawn Portals?**
 1. Portals to Spawn: Add all the portals within the level that you'd like to activate automatically. Note: The portals have to be in the world!<br/><br/>
@@ -41,6 +43,9 @@ In the details panel, change these values to whatever you need: <br/>
 **Has Cube Spawner?**
 1. Has Cube Spawner?: If a cube spawner exists in the level, set to true. This destroys the spawned in cube when player walks through.
 2. BP Cube Spawner: Set this to the cube spawner in the level.
+
+**Portal Gun**
+1. BP Gun Ref: Select the gun in the world. 
 
 # Portal Gun Setup
 The portal gun is optional. Portals will work without the gun. However, the gun is an exit portal-only gun! Which means you need to tie it to an existing portal for it to work. This is due to meet the requirements of the ICA. You need to hold down E or LMB to spawn portals in intervals. <br/>
