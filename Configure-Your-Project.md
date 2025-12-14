@@ -4,7 +4,7 @@ There are several things you need to do to get the portals to work correctly. It
 You need to make these channels in your project settings for dynamic objects and pawns to be able to walk through portals placed against walls.
 1. Go to Edit -> Project Settings -> Under the Engine tab on the left, click on Collision. 
 2. Add these entries into the Collision and Trace channels. **Note: They have to be the exact same names and are case sensitive.**
-<img width="1280" height="323" alt="image" src="https://github.com/user-attachments/assets/2785df25-3a8a-4605-b635-36242aef827e" />
+<img width="779" height="336" alt="image" src="https://github.com/user-attachments/assets/e2467a11-5761-469d-8f41-f72e873ab12e" />
 <br/>
 <br/>
 
