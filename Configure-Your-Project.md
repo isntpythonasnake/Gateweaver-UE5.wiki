@@ -25,6 +25,7 @@ Important! Without this setting, the render target will clip into the portal sur
 1. Go to Edit -> Project Settings -> Search for "clip plane".
 2. Change Near Clip Plane to 0.1
 3. Check the Support Global Clip Plane
+4. Restart your editor.
 <img width="753" height="317" alt="Screenshot 2025-12-14 171842" src="https://github.com/user-attachments/assets/32b97f26-b64c-4cf3-a6eb-f7a3b28c8e46" />
 <br/>
 <br/>
