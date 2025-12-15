@@ -1,4 +1,4 @@
-There are several things you need to do to get the portals to work correctly. It shouldn't clash with your existing setup, except maybe the portal gun's hand socket might be redundant if you have that already.
+There are several things you need to do **BEFORE IMPORTING THE PLUGIN** to get the portals to work correctly. It shouldn't clash with your existing setup, except maybe the portal gun's hand socket might be redundant if you have that already.
 
 **Collision & Trace Channels** <br/>
 You need to make these channels in your project settings for dynamic objects and pawns to be able to walk through portals placed against walls.
