@@ -35,7 +35,7 @@ Important! Without this setting, the render target will clip into the portal sur
 Optional: The template by default doesn't have camera functionality built in so this might be a good set of options to enable for your own project too!
 
 <ins>Walk off Edges</ins>
-1. In BP_GAD2010, click on Character Movement in the Components panel, type "edge" in the details panel -> Check Can walk off edges.
+1. In BP_GAD2010, click on Character Movement in the Components panel, type "edge" in the details panel -> Check Can walk off ledges.
 <img width="396" height="202" alt="image" src="https://github.com/user-attachments/assets/0dd4237c-993c-4e4e-b3cb-a103a1dc7cda" />
 <br/><br/>
 
