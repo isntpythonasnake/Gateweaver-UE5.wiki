@@ -1,6 +1,6 @@
 There are several things you need to do **BEFORE IMPORTING THE PLUGIN** to get the portals to work correctly. It shouldn't clash with your existing setup, except maybe the portal gun's hand socket might be redundant if you have that already.
 
-**Collision & Trace Channels** <br/>
+### **Collision & Trace Channels** <br/>
 You need to make these channels in your project settings for dynamic objects and pawns to be able to walk through portals placed against walls.
 1. Go to Edit -> Project Settings -> Under the Engine tab on the left, click on Collision. 
 2. Add these entries into the Collision and Trace channels. **Note: They have to be the exact same names and are case sensitive.**
@@ -9,7 +9,7 @@ You need to make these channels in your project settings for dynamic objects and
 <br/>
 <br/>
 
-**Portal Gun Socket** <br/>
+### **Portal Gun Socket** <br/>
 The player has to have a socket in its skeletal mesh to hold the portal gun.
 1. Open the BP_GAD2010 blueprint.
 2. In the details panel, under the Mesh category, double click on the Skeletal Mesh to open it.
@@ -21,7 +21,7 @@ The player has to have a socket in its skeletal mesh to hold the portal gun.
 <br/>
 <br/>
 
-**Clip Plane** <br/>
+### **Clip Plane** <br/>
 Important! Without this setting, the render target will clip into the portal surface and it'll look distorted. 
 1. Go to Edit -> Project Settings -> Search for "clip plane".
 2. Change Near Clip Plane to 0.1
@@ -31,7 +31,7 @@ Important! Without this setting, the render target will clip into the portal sur
 <br/>
 <br/>
 
-**Enable Camera Rotation & Allow Walking Off Edge** <br/>
+### **Enable Camera Rotation & Allow Walking Off Edge** <br/>
 Optional: The template by default doesn't have camera functionality built in so this might be a good set of options to enable for your own project too!
 
 <ins>Walk off Edges</ins>
