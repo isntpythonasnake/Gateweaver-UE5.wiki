@@ -5,7 +5,7 @@ Honestly I have no idea what went through my mind but I think it came out rather
 I know but I'm unable to solve it at this time. Apologies. If you know how to do it, read my source code then send me a text on discord! <br/>
 
 **3. I can't use buttons when I have the portal gun equipped.** <br/>
-Yes unfortunately that's one of the few limitations that comes with the interaction system by Ant. It's out of my control, therefore, I've made the BP_LevelTrigger to detach and drop the gun to its original spot. You can find its set up in [this page](https://github.com/isntpythonasnake/Gateweaver-UE5/wiki/Setting-Up#level-trigger-setup). <br/>
+Yes unfortunately that's one of the few limitations that comes with the interaction system by Ant. It's out of my control, therefore, I've made the BP_LevelTrigger to detach and drop the gun to its original spot. The caveat is you have to use this BP_Gun's actor (You can modify the mesh if you want) to get the trigger to work. You can find its set up in [this page](https://github.com/isntpythonasnake/Gateweaver-UE5/wiki/Setting-Up#level-trigger-setup). <br/>
 
 **4. I saw your levels had a different third person camera setup. How did you do that?** <br/>
 By doing [these steps at the bottom of the page](https://github.com/isntpythonasnake/Gateweaver-UE5/wiki/Configure-Your-Project#enable-camera-rotation--allow-walking-off-edge-)! <br/>
