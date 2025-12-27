@@ -1,1 +1,1 @@
-I love Manchester. The city, not the football club.
+All credit is due to Valve's Portal game. I only tried to recreate their portal mechanics.
