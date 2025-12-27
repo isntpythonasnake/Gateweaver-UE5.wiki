@@ -13,5 +13,8 @@ By doing [these steps at the bottom of the page](https://github.com/isntpythonas
 **5. The cube doesn't seem to be teleporting through the portal consistently. Is it a bug?** <br/>
 Unfortunately I forgot to account for cube sizes... You can manually fix this by moving the DestinationTP arrow, within BP_Portal, a little bit forward away from the portal's surface. <br/>
 
+**6. I'm a lecturer. How would I grade this assignment?** <br/>
+Probably a placement opportunity would be better than a grade. :) <br/>
+
 **6. How do I contact you?** <br/>
 I'm always available on discord! _@ninya.dev_ <br/>
