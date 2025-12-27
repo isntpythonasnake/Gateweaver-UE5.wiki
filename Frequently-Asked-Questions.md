@@ -16,5 +16,5 @@ Unfortunately I forgot to account for cube sizes... You can manually fix this by
 **6. I'm a lecturer. How would I grade this assignment?** <br/>
 Probably a placement opportunity would be better than a grade. :) <br/>
 
-**6. How do I contact you?** <br/>
+**7. How do I contact you?** <br/>
 I'm always available on discord! _@ninya.dev_ <br/>
