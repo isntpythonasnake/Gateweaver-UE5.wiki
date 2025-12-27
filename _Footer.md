@@ -1,0 +1,1 @@
+I love Manchester. The city, not the football club.
