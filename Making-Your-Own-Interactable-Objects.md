@@ -14,5 +14,6 @@ Please note that you can only spawn one portal at a time (like the cube), only b
 3. If you have a line trace, insert the hit result's transform into the event. Otherwise, put your own transform into the event. Do remember not to mess with the scale (Unless you really need that).
 
 An example of spawning portals. Here I used my own algorithm to validate a surface before spawning a portal. In hindsight, I could've put this function inside the event as well but that is up to you to change it.
-<img width="1342" height="421" alt="image" src="https://github.com/user-attachments/assets/d197b8ac-ccd5-474f-b653-611137f7c114" />
+<img width="1337" height="465" alt="image" src="https://github.com/user-attachments/assets/38c2aa8d-dcc6-488b-9844-3769d007a5e6" />
+
 
