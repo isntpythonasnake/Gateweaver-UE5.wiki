@@ -40,13 +40,14 @@ Optional: The template by default doesn't have camera functionality built in so 
 <br/><br/>
 
 <ins>Camera Rotation</ins>
-1. Create new Input Action -> Name it as "IA_Look".
-2. In it, change Value Type to Axis2D (Vector2D).
-3. Save and close.
-4. In IMC_GAD2010 -> Add the new input action.
-5. Set input as Mouse XY 2D-Axis.
-6. Set modifier to Negate.
-7. In BP_GAD2010, follow this blueprint below. (Note: split the Action Value struct): 
+1. In the BP_GAD2010, click on the SpringArm. On the Camera Settings in the Details Panel, check Use Pawn Control Rotaion
+2. Create new Input Action -> Name it as "IA_Look".
+3. In it, change Value Type to Axis2D (Vector2D).
+4. Save and close.
+5. In IMC_GAD2010 -> Add the new input action.
+6. Set input as Mouse XY 2D-Axis.
+7. Set modifier to Negate.
+8. In BP_GAD2010, follow this blueprint below. (Note: split the Action Value struct): 
 <img width="1005" height="343" alt="image" src="https://github.com/user-attachments/assets/45746c41-135c-4ef1-9614-1c7b0dead332" />
 
 
