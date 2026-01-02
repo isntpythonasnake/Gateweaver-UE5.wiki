@@ -11,7 +11,7 @@ Yes unfortunately that's one of the few limitations that comes with the interact
 By doing [these steps at the bottom of the page](https://github.com/isntpythonasnake/Gateweaver-UE5/wiki/Configure-Your-Project#enable-camera-rotation--allow-walking-off-edge-)! <br/>
 
 **5. The cube doesn't seem to be teleporting through the portal consistently. Is it a bug?** <br/>
-You're probably on versions older than v2.1. I fixed this in version 2.1! <br/>
+You're probably on an older version of my plugin. I fixed this in [version 2.1](https://github.com/isntpythonasnake/Gateweaver-UE5/releases/tag/v2.1)! <br/>
 
 **6. I'm a lecturer. How would I grade this assignment?** <br/>
 Probably a placement opportunity would be better than a grade. :) <br/>
