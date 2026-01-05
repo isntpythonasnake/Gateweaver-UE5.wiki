@@ -13,8 +13,11 @@ By doing [these steps at the bottom of the page](https://github.com/isntpythonas
 **5. The cube doesn't seem to be teleporting through the portal consistently. Is it a bug?** <br/>
 You're probably on an older version of my plugin. I fixed this in [version 2.1](https://github.com/isntpythonasnake/Gateweaver-UE5/releases/tag/v2.1)! <br/>
 
-**6. I'm a lecturer. How would I grade this assignment?** <br/>
+**6. You said you added a crosshair on the gun. Where is it and why do I get an error instead?** <br/>
+Yes I just realised it, today on the 5th. I fixed this in the [latest version](https://github.com/isntpythonasnake/Gateweaver-UE5/releases)! I'm so glad I discovered it while making gifs for my readme.
+
+**7. I'm a lecturer. How would I grade this assignment?** <br/>
 Probably a placement opportunity would be better than a grade. :) <br/>
 
-**7. How do I contact you?** <br/>
+**8. How do I contact you?** <br/>
 I'm always available on discord! _@ninya.dev_ <br/>
