@@ -50,4 +50,5 @@ Optional: The template by default doesn't have camera functionality built in so 
 8. In BP_GAD2010, follow this blueprint below. (Note: split the Action Value struct): 
 <img width="1005" height="343" alt="image" src="https://github.com/user-attachments/assets/45746c41-135c-4ef1-9614-1c7b0dead332" />
 
-
+### **Persistent Actor** <br/>
+Note! You need this BP_PersistentActor placed in the world for crosshairs to function on the portal gun! This file is conveniently located in the Actors folder within the plugin. Just drag and drop into the world, anywhere.
