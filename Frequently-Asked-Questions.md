@@ -14,7 +14,7 @@ By doing [these steps at the bottom of the page](https://github.com/isntpythonas
 You're probably on an older version of my plugin. I fixed this in [version 2.1](https://github.com/isntpythonasnake/Gateweaver-UE5/releases/tag/v2.1)! <br/>
 
 **6. You said you added a crosshair on the gun. Where is it and why do I get an error instead?** <br/>
-Yes I just realised it, today on the 5th. I fixed this in the [latest version](https://github.com/isntpythonasnake/Gateweaver-UE5/releases)! I'm so glad I discovered it while making gifs for my readme.
+Yes I just realised it, today on the 5th. I fixed this in the [latest version](https://github.com/isntpythonasnake/Gateweaver-UE5/releases)! Please read the "[Configure Your Project](https://github.com/isntpythonasnake/Gateweaver-UE5/wiki/Configure-Your-Project)" page in the wiki on how to set it up. I'm so glad I discovered it while making gifs for my readme.
 
 **7. I'm a lecturer. How would I grade this assignment?** <br/>
 Probably a placement opportunity would be better than a grade. :) <br/>
